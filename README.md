@@ -36,3 +36,7 @@ Tell us whether you want public credit under a chosen alias. Please use a privac
 ## Helping maintain this project
 
 Review proposals, test specific language pairs or reproduce a compatibility report with synthetic text. Keep provider-specific formatting inside an adapter. Please include new offline tests and compatibility notes in every adapter pull request. No access to release credentials is required.
+
+## Code license
+
+Copyright TranslatorLAB contributors. The original adapter source and validate.py is licensed under [GPL-3.0-only](LICENSE), without warranty. Mark modified versions and provide the corresponding source when redistributing as required by the license. This grant does not cover third-party models, data or branding. Forks may identify their origin without implying official endorsement.
