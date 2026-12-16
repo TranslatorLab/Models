@@ -1,0 +1,27 @@
+name: Suggest a translation model · 推荐模型
+description: Share a link or a language-specific improvement
+title: "[Model] "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Model card or public download URL · 公开地址
+    validations:
+      required: true
+  - type: input
+    id: pair
+    attributes:
+      label: Source and target languages · 语言方向
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why is it useful? · 优点和自写例句
+      description: Optional speed, VRAM, test hardware and translation examples. Do not include private data or scripts.
+  - type: input
+    id: license
+    attributes:
+      label: License link · 授权说明
+  - type: input
+    id: credit
+    attributes:
+      label: Optional public credit alias · 公开署名（选填）
